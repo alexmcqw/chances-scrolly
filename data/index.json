@@ -1,0 +1,49 @@
+{
+ "source": "NYC HPD, Advertised Lotteries on Housing Connect (By Building and By Lottery)",
+ "years": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "fields": {
+  "lotteries": [
+   "lotteryId",
+   "name",
+   "startYear",
+   "startDate",
+   "typeIndex",
+   "statusIndex"
+  ],
+  "buildings": [
+   "lotteryId",
+   "x",
+   "y",
+   "communityDistrict",
+   "address",
+   "units",
+   "unitsBySize[studio,1br,2br,3br,4br+]",
+   "unitsByIncome[eli,vli,li,mod,mid,aboveMid]"
+  ]
+ },
+ "types": [
+  "Rental",
+  "Owner"
+ ],
+ "statuses": [
+  "Active",
+  "Closed",
+  "Tenant Selection",
+  "All Units Filled"
+ ],
+ "boroughs": {
+  "MN": "Manhattan",
+  "BX": "Bronx",
+  "BK": "Brooklyn",
+  "QN": "Queens",
+  "SI": "Staten Island"
+ }
+}
